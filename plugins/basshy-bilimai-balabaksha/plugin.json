@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "author": {
     "email": "elmira.dabylova@bilimland.com",
-    "name": "Elmira Dabylova"
+    "name": "BilimAI"
   },
   "description": "Три навыка для руководителя дошкольной организации Казахстана: трёхлетняя программа развития, годовой план и циклограмма деятельности руководителя.",
   "extensions": {
@@ -19,7 +19,7 @@
           "Жылдық жоспар / Годовой план",
           "Іс әрекет циклограммасы / Циклограмма деятельности"
         ],
-        "developerName": "Elmira Dabylova",
+        "developerName": "BilimAI",
         "displayName": "Basshy BilimAI Balabaksha",
         "logo": "./assets/bilim-ai-head-logo.png",
         "longDescription": "Мектепке дейінгі ұйым басшысының құжаттарын кірістірілген үлгілер негізінде дайындайды: үш жылдық даму бағдарламасы, жылдық жоспар және ай не апта циклограммасы. Нәтижелер өңделетін DOCX түрінде беріледі.",
@@ -28,5 +28,5 @@
     }
   },
   "name": "basshy-bilimai-balabaksha",
-  "version": "1.0.11"
+  "version": "1.0.12"
 }
